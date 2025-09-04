@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Pendaftaran</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Formulir Pendaftaran</h1>
+        <center>
+            <nav>
+            <a href="beranda.html">Beranda</a>
+            <a href="formulir.html">Formulir Pendaftaran</a>
+            <a href="daftar.html">Daftar Peserta</a>
+        </nav>
+        </center>
+    </header>
+
+    <main>
+        <center>
+            <h2>Langkah-langkah Pendaftaran</h2>
+        </center>
+        
+        <section class="form-container">
+            
+            <ol>
+                <li>Isi nama lengkap dan kelas</li>
+                <li>Pilih jenis lomba yang diminati</li>
+                <li>Masukkan nomor HP aktif</li>
+                <li>Klik tombol daftar</li>
+            </ol>
+        </section>
+
+        <section class="form-container">
+            <form action="#" method="post">
+                <label for="nama">Nama Lengkap</label>
+                <input type="text" id="nama" name="nama" placeholder="Masukkan nama" required>
+
+                <label>Jenis Kelamin</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="gender" value="Laki-laki" required> Laki-laki</label>
+                    <label><input type="radio" name="gender" value="Perempuan"> Perempuan</label>
+                </div>
+
+                <label for="kelas">Kelas</label>
+                <select id="kelas" name="kelas" required>
+                    <option value="">Pilih Kelas</option>
+                    <option value="X PPLG 1">X PPLG 1</option>
+                    <option value="X PPLG 2">X PPLG 2</option>
+                    <option value="X PPLG 3">X PPLG 3</option>
+                    <option value="XI PPLG 1">XI PPLG 1</option>
+                    <option value="XI PPLG 2">XI PPLG 2</option>
+                    <option value="XI PPLG 3">XI PPLG 3</option>
+                    <option value="XII PPLG 1">XII PPLG 1</option>
+                    <option value="XII PPLG 2">XII PPLG 2</option>
+                    <option value="XII PPLG 3">XII PPLG 3</option>
+                </select>
+
+                <label for="lomba">Pilih Lomba</label>
+                <select id="lomba" name="lomba" required>
+                    <option value="">Pilih Lomba</option>
+                    <option value="Futsal">Futsal</option>
+                    <option value="Basket">Basket</option>
+                    <option value="Taekwondo">Taekwondo</option>
+                    <option value="Silat">Silat</option>
+                    <option value="Badminton">Badminton</option>
+                    <option value="Voli">Voli</option>
+                    <option value="Paskibra">Paskibra</option>
+                    <option value="Pramuka">Pramuka</option>
+                </select>
+
+                <label for="hp">No. HP</label>
+                <input type="tel" id="hp" name="hp" placeholder="08xxxxxxxxxx" required>
+
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="syarat" required> Saya menyetujui syarat & ketentuan</label>
+                </div>
+
+                <button type="submit">Daftar</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
